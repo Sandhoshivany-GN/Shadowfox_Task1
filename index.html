@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandhoshivany | Professional Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        /* Custom class for a subtle pattern background */
+        .pattern-bg-hero {
+            background-image: url(images/photo-1480506132288-68f7705954bd.avif);
+            background-size: 40px 40px;
+        }
+
+        /* --- New CSS for Fade-in Effect --- */
+        .fade-in-section {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+
+        .fade-in-section.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <nav class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0">
+                    <a href="#hero" class="text-2xl font-bold text-purple-500">Sandhoshivany</a>
+                </div>
+                <div class="hidden sm:ml-6 sm:flex sm:space-x-4 items-center">
+                    <a href="#about" class="text-pink-900 hover:text-purple-600 px-3 py-2 rounded-md text-sm font-medium transition duration-150">About</a>
+                    <a href="#background" class="text-pink-900 hover:text-purple-600 px-3 py-2 rounded-md text-sm font-medium transition duration-150">Background</a>
+                    <a href="#skills" class="text-pink-900 hover:text-purple-600 px-3 py-2 rounded-md text-sm font-medium transition duration-150">Skills</a>
+                    <a href="#portfolio" class="text-pink-900 hover:text-purple-600 px-3 py-2 rounded-md text-sm font-medium transition duration-150">Portfolio</a>
+                    <a href="#contact" class="text-pink-900 hover:text-purple-600 px-3 py-2 rounded-md text-sm font-medium transition duration-150">Contact</a>
+                    <a href="#resume" class="text-pink-900 hover:text-purple-600 px-3 py-2 rounded-md text-sm font-medium transition duration-150">Resume</a>
+                    
+                    <a href="images/Resume (1).pdf" download class="ml-4 inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-full shadow-sm text-white bg-pink-600 hover:bg-pink-700 transition duration-150">
+                        <div data-lucide="download" class="w-4 h-4 mr-2"></div>
+                        Download CV
+                    </a>
+                </div>
+                <button id="mobile-menu-button" class="sm:hidden p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-500" aria-expanded="false">
+                    <svg class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <div class="sm:hidden hidden" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#about" class="text-pink-900 hover:bg-indigo-50 hover:text-purple-600 block px-3 py-2 rounded-md text-base font-medium transition duration-150">About</a>
+                <a href="#background" class="text-pink-900 hover:bg-indigo-50 hover:text-purple-600 block px-3 py-2 rounded-md text-base font-medium transition duration-150">Background</a>
+                <a href="#skills" class="text-pink-900 hover:bg-indigo-50 hover:text-purple-600 block px-3 py-2 rounded-md text-base font-medium transition duration-150">Skills</a>
+                <a href="#portfolio" class="text-pink-900 hover:bg-indigo-50 hover:text-purple-600 block px-3 py-2 rounded-md text-base font-medium transition duration-150">Portfolio</a>
+                <a href="#contact" class="text-pink-900 hover:bg-indigo-50 hover:text-purple-600 block px-3 py-2 rounded-md text-base font-medium transition duration-150">Contact</a>
+                <a href="#resume" class="text-pink-900 hover:bg-indigo-50 hover:text-purple-600 block px-3 py-2 rounded-md text-base font-medium transition duration-150">Resume</a>
+                <a href="images/Resume (1).pdf" download class="block w-full text-center px-3 py-2 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-pink-600 hover:bg-pink-700 transition duration-150">
+                    <div data-lucide="download" class="w-5 h-5 mr-2 inline-block"></div>
+                    Download CV
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto">
+        <section id="hero" class="py-24 md:py-32 px-4 sm:px-6 lg:px-8 bg-white rounded-xl shadow-lg mt-8 mb-12 pattern-bg-hero bg-cover">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="order-2 md:order-1">
+                    <h1 class="text-5xl md:text-6xl font-extrabold tracking-tight text-white">
+                        Hi, I'm <span class="text-white">Sandhoshivany</span>
+                    </h1>
+                    <p class="mt-4 text-2xl text-white font-medium">
+                        2nd Year Student | AI & Data Science (AIDS)
+                    </p>
+                    <p class="mt-6 text-lg text-white">
+                        I am actively learning to build intelligent systems and data-driven web experiences. Let's create something amazing together.
+                    </p>
+                    <div class="mt-8 flex space-x-4">
+                        <a href="#portfolio" class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-full shadow-lg text-white bg-purple-600 hover:bg-purple-700 transition duration-300 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-purple-500">
+                            View Work
+                        </a>
+                        <a href="#contact" class="inline-flex items-center justify-center px-6 py-3 border border-purple-600 text-base font-medium rounded-full text-purple-600 bg-white hover:bg-purple-50 transition duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-purple-500">
+                            Get In Touch
+                        </a>
+                    </div>
+                </div>
+                <div class="order-1 md:order-2 flex justify-center">
+                    <div class="w-64 h-64 md:w-80 md:h-80 bg-gray-200 rounded-full flex items-center justify-center overflow-hidden border-4 border-purple-500 shadow-xl">
+                        <img src="images/royal-s-crown-logo-vector-30097532.avif"
+                             alt="Professional Portrait Placeholder"
+                             class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="py-16 md:py-24 px-4 sm:px-6 lg:px-8 fade-in-section">
+            <h2 class="text-4xl font-bold text-center text-gray-900 mb-12">About Me</h2>
+            <div class="bg-white p-8 md:p-12 rounded-xl shadow-lg border border-gray-100">
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="md:col-span-2">
+                        <p class="mt-4 text-lg text-gray-600 leading-relaxed">
+                            Hello! I'm Sandhoshivany, a 2nd year student specializing in **Artificial Intelligence and Data Science (AIDS)**. I am passionate about applying machine learning principles to build intelligent, high-performance, and intuitive frontend applications.
+                        </p>
+                        <p class="mt-4 text-lg text-gray-600 leading-relaxed">
+                            My focus is on mastering the fundamental concepts of AI while gaining hands-on experience with modern web technologies like React and Python frameworks. I am a strong advocate for accessible design and efficient code, aiming to bridge the gap between complex data analysis and clean user interfaces.
+                        </p>
+                        <p class="mt-4 text-lg text-gray-600 leading-relaxed">
+                            I am currently seeking internship opportunities to apply my theoretical knowledge to real-world software development challenges. When not coding, I enjoy exploring new data science projects and contributing to open-source communities.
+                        </p>
+                    </div>
+                    <div class="md:col-span-1 space-y-6">
+                        <div class="bg-indigo-50 p-6 rounded-lg shadow-inner">
+                            <div data-lucide="award" class="w-6 h-6 text-indigo-600 mb-2"></div>
+                            <p class="text-3xl font-bold text-indigo-800">2nd Year</p>
+                            <p class="text-sm text-indigo-600">AI & Data Science (AIDS)</p>
+                        </div>
+                        <div class="bg-indigo-50 p-6 rounded-lg shadow-inner">
+                            <div data-lucide="rocket" class="w-6 h-6 text-indigo-600 mb-2"></div>
+                            <p class="text-3xl font-bold text-indigo-800">10+</p>
+                            <p class="text-sm text-indigo-600">Academic Projects</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="background" class="py-16 md:py-24 px-4 sm:px-6 lg:px-8 bg-gray-100 pattern-bg-timeline bg-cover fade-in-section">
+            <h2 class="text-4xl font-bold text-center text-gray-900 mb-12">Academic Background</h2>
+            
+            
+                <h3 class="text-3xl font-semibold text-gray-900 border-b-2 border-indigo-200 pb-2 flex items-center">
+                    <div data-lucide="graduation-cap" class="w-6 h-6 text-indigo-600 mr-3"></div>
+                    Education
+                </h3>
+                
+                <div class="relative">
+                    <div class="hidden md:block absolute left-4 top-0 bottom-0 w-0.5 bg-indigo-300"></div>
+
+                    <div class="flex flex-col md:flex-row mb-8">
+                        <div class="md:w-1/4 text-gray-500 md:text-right md:pr-8 pt-1 text-sm font-medium">
+                            2024 - 2028
+                        </div>
+                        <div class="relative md:w-3/4 bg-white p-6 rounded-xl shadow-lg border border-indigo-100 transition duration-300 hover:shadow-xl">
+                            <div class="hidden md:block absolute -left-2.5 top-6 w-5 h-5 bg-indigo-600 rounded-full border-4 border-white"></div>
+                            <h4 class="text-xl font-bold text-gray-900">B.Tech in AI & Data Science (AIDS)</h4>
+                            <p class="text-indigo-600 font-medium mb-2">Sri Venkateswara College Of Engineering</p>
+                            <p class="text-sm text-gray-600">
+                                Current student, focusing on Data Structures, Algorithms, Machine Learning, and Frontend Technologies. Maintained a CGPA of 8.7.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col md:flex-row mb-8">
+                        <div class="md:w-1/4 text-gray-500 md:text-right md:pr-8 pt-1 text-sm font-medium">
+                            2022
+                        </div>
+                        <div class="relative md:w-3/4 bg-white p-6 rounded-xl shadow-lg border border-indigo-100 transition duration-300 hover:shadow-xl">
+                            <div class="hidden md:block absolute -left-2.5 top-6 w-5 h-5 bg-indigo-600 rounded-full border-4 border-white"></div>
+                            <h4 class="text-xl font-bold text-gray-900">High School </h4>
+                            <p class="text-indigo-600 font-medium mb-2">Velankanni Matriculation Higher Secondary School</p>
+                            <p class="text-sm text-gray-600">
+                                Achieved strong foundation in Mathematics ,Physics,Chemistry and Computer Science fueling interest in data-driven computing.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            
+        </section>
+
+        <section id="skills" class="py-16 md:py-24 px-4 sm:px-6 lg:px-8 fade-in-section">
+            <h2 class="text-4xl font-bold text-center text-gray-900 mb-12">Skills & Technologies</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300">
+                    <div data-lucide="layout-grid" class="w-8 h-8 text-indigo-600 mb-4"></div>
+                    <h3 class="text-2xl font-semibold text-gray-900 mb-4">Data Analytics</h3>
+                    <ul class="space-y-3 text-gray-600">
+                        <li class="flex items-center"><div data-lucide="check-circle" class="w-4 h-4 text-green-500 mr-2"></div>Data Cleaning and Preparation</li>
+                        <li class="flex items-center"><div data-lucide="check-circle" class="w-4 h-4 text-green-500 mr-2"></div>Statistical Analysis</li>
+                        <li class="flex items-center"><div data-lucide="check-circle" class="w-4 h-4 text-green-500 mr-2"></div>Problem Framing</li>
+                        <li class="flex items-center"><div data-lucide="check-circle" class="w-4 h-4 text-green-500 mr-2"></div>Documentation</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300">
+                    <div data-lucide="server" class="w-8 h-8 text-indigo-600 mb-4"></div>
+                    <h3 class="text-2xl font-semibold text-gray-900 mb-4">AI, Data & Backend</h3>
+                    <ul class="space-y-3 text-gray-600">
+                        <li class="flex items-center"><div data-lucide="check-circle" class="w-4 h-4 text-green-500 mr-2"></div> Python(Pandas, NumPy)</li>
+                        <li class="flex items-center"><div data-lucide="check-circle" class="w-4 h-4 text-green-500 mr-2"></div> Machine Learning Concepts</li>
+                        <li class="flex items-center"><div data-lucide="check-circle" class="w-4 h-4 text-green-500 mr-2"></div> SQL, MongoDB (Basic)</li>
+                        <li class="flex items-center"><div data-lucide="check-circle" class="w-4 h-4 text-green-500 mr-2"></div> Node.js, Express (Basic)</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300">
+                    <div data-lucide="tool" class="w-8 h-8 text-indigo-600 mb-4"></div>
+                    <h3 class="text-2xl font-semibold text-gray-900 mb-4">Tools & Workflow</h3>
+                    <ul class="space-y-3 text-gray-600">
+                        <li class="flex items-center"><div data-lucide="check-circle" class="w-4 h-4 text-green-500 mr-2"></div> Git, GitHub/GitLab</li>
+                        <li class="flex items-center"><div data-lucide="check-circle" class="w-4 h-4 text-green-500 mr-2"></div> VS Code, Jupyter Notebook</li>
+                        <li class="flex items-center"><div data-lucide="check-circle" class="w-4 h-4 text-green-500 mr-2"></div> Agile/Scrum (Academic)</li>
+                        <li class="flex items-center"><div data-lucide="check-circle" class="w-4 h-4 text-green-500 mr-2"></div> CI/CD Basics (Netlify, Vercel)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="py-16 md:py-24 px-4 sm:px-6 lg:px-8 fade-in-section">
+            <h2 class="text-4xl font-bold text-center text-gray-900 mb-12">Featured Projects</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <div class="bg-white rounded-xl shadow-xl overflow-hidden group hover:shadow-indigo-300 transition duration-300 transform hover:-translate-y-1">
+                    <img src="https://placehold.co/600x400/3182CE/FFFFFF?text=E-Commerce+Platform"
+                            alt="E-Commerce Platform Screenshot"
+                            class="w-full h-48 object-cover group-hover:opacity-90 transition duration-300">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">E-Commerce Platform Redesign</h3>
+                        <p class="text-gray-600 mb-4 text-sm">A full-stack application built with React and Node.js, focusing on optimized checkout flows and a responsive mobile experience.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 text-xs font-medium bg-indigo-100 text-indigo-800 rounded-full">React</span>
+                            <span class="px-3 py-1 text-xs font-medium bg-gray-200 text-gray-800 rounded-full">Node.js</span>
+                            <span class="px-3 py-1 text-xs font-medium bg-teal-100 text-teal-800 rounded-full">MongoDB</span>
+                        </div>
+                        <button data-action="open-modal" data-project-id="ecommerce" class="text-indigo-600 font-medium hover:text-indigo-800 flex items-center">
+                            View Project Images
+                            <div data-lucide="image" class="w-4 h-4 ml-1"></div>
+                        </button>
+                        <a href="#" target="_blank" class="text-sm mt-2 block text-gray-500 hover:text-indigo-600">
+                        </a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-xl overflow-hidden group hover:shadow-indigo-300 transition duration-300 transform hover:-translate-y-1">
+                    <img src="https://placehold.co/600x400/9F7AEA/FFFFFF?text=Data+Visualization+Dashboard"
+                            alt="Data Visualization Dashboard Screenshot"
+                            class="w-full h-48 object-cover group-hover:opacity-90 transition duration-300">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Real-Time Analytics Dashboard</h3>
+                        <p class="text-gray-600 mb-4 text-sm">A data visualization tool using Vue.js and D3.js to display complex metrics with interactive charts and tables.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 text-xs font-medium bg-green-100 text-green-800 rounded-full">Vue.js</span>
+                            <span class="px-3 py-1 text-xs font-medium bg-purple-100 text-purple-800 rounded-full">D3.js</span>
+                            <span class="px-3 py-1 text-xs font-medium bg-gray-200 text-gray-800 rounded-full">API</span>
+                        </div>
+                        <button data-action="open-modal" data-project-id="analytics" class="text-indigo-600 font-medium hover:text-indigo-800 flex items-center">
+                            View Project Images
+                            <div data-lucide="image" class="w-4 h-4 ml-1"></div>
+                        </button>
+                        <a href="#" target="_blank" class="text-sm mt-2 block text-gray-500 hover:text-indigo-600">
+                        </a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-xl overflow-hidden group hover:shadow-indigo-300 transition duration-300 transform hover:-translate-y-1">
+                    <img src="https://placehold.co/600x400/ED8936/FFFFFF?text=Design+System"
+                            alt="Design System Documentation Screenshot"
+                            class="w-full h-48 object-cover group-hover:opacity-90 transition duration-300">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Design </h3>
+                        <p class="text-gray-600 mb-4 text-sm">A clean, custom-built documentation site for a reusable component library, focusing on clarity and ease of use.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 text-xs font-medium bg-yellow-100 text-yellow-800 rounded-full">HTML/CSS</span>
+                            <span class="px-3 py-1 text-xs font-medium bg-red-100 text-red-800 rounded-full">SASS</span>
+                            <span class="px-3 py-1 text-xs font-medium bg-blue-100 text-blue-800 rounded-full">JavaScript</span>
+                        </div>
+                        <button data-action="open-modal" data-project-id="design" class="text-indigo-600 font-medium hover:text-indigo-800 flex items-center">
+                            View Project Images
+                            <div data-lucide="image" class="w-4 h-4 ml-1"></div>
+                        </button>
+                        <a href="#" target="_blank" class="text-sm mt-2 block text-gray-500 hover:text-indigo-600">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="resume" class="py-16 md:py-24 px-4 sm:px-6 lg:px-8 bg-gray-100 text-gray-800 rounded-xl shadow-xl mb-12 fade-in-section">
+            <h2 class="text-4xl font-bold text-center mb-6 text-gray-900">My Resume</h2>
+            <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto">
+                A detailed summary of my academic progress, technical skills, and projects is available for download in PDF format.
+            </p>
+
+            <div class="max-w-4xl mx-auto bg-white p-8 rounded-xl shadow-2xl border-t-4 border-indigo-600">
+                <div class="flex flex-col md:flex-row items-center justify-between space-y-4 md:space-y-0">
+                    <div class="flex items-center space-x-4">
+                        <div data-lucide="file-text" class="w-10 h-10 text-indigo-600"></div>
+                        <div>
+                            <p class="text-xl font-semibold text-pink-900">Sandhoshivany's Resume</p>
+                        </div>
+                    </div>
+                    
+                    <a href="images/Resume (1).pdf" download class="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-full shadow-md text-white bg-indigo-600 hover:bg-indigo-700 transition duration-300 transform hover:scale-105">
+                        <div data-lucide="download" class="w-5 h-5 mr-2"></div>
+                        Download Full Resume
+                    </a>
+                </div>
+                
+                <div class="mt-8">
+                    <p class="text-lg font-extrabold text-gray-900 mb-2">Key Highlights:</p>
+                    <ul class="list-disc list-inside text-gray-600 space-y-1 ml-4 text-sm">
+                        <li>Currently mastering Python for Data Science and Machine Learning.</li>
+                        <li>Proficient in HTML/CSS/JavaScript for modern web development.</li>
+                        <li>Strong grasp of Data Structures and Algorithms concepts.</li>
+                        <li>Experience with Git and academic project management.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <section id="contact" class="py-16 md:py-24 px-4 sm:px-6 lg:px-8 text-gray-800 rounded-xl shadow-xl mb-8">
+            <h2 class="text-4xl font-bold text-center mb-6 text-gray-900">Let's Connect</h2>
+            <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto">I'm currently looking for internships and collaborative projects in AI/Data Science or Frontend Development. Let's connect!</p>
+
+            <div class="max-w-xl mx-auto space-y-6">
+    <div class="flex flex-col items-center p-4 bg-white rounded-xl shadow-lg border border-gray-200">
+        <h3 class="text-lg font-semibold text-gray-900 mb-2 flex items-center">
+            <div data-lucide="mail" class="w-5 h-5 text-indigo-600 mr-2"></div>
+            My Email Address
+        </h3>
+        <a href="mailto:sandhoshivany@gmail.com" class="text-indigo-600 hover:text-indigo-800 font-mono text-sm break-all">
+            sandhoshivany@gmail.com
+        </a>
+    </div>
+
+    <div class="flex justify-around">
+        <a href="https://www.linkedin.com/in/sandhoshivany-g-n-0381b2333?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B54Jl4pRATcS6ybFjue0E5w%3D%3D" target="_blank" class="flex flex-col items-center p-4 bg-indigo-600 text-white hover:bg-indigo-700 rounded-lg transition duration-300 w-1/2 mx-2">
+            <div data-lucide="linkedin" class="w-6 h-6 mb-2"></div>
+            <span class="text-sm font-medium">LinkedIn</span>
+        </a>
+        <a href="https://github.com/Sandhoshivany-GN" target="_blank" class="flex flex-col items-center p-4 bg-indigo-600 text-white hover:bg-indigo-700 rounded-lg transition duration-300 w-1/2 mx-2">
+            <div data-lucide="github" class="w-6 h-6 mb-2"></div>
+            <span class="text-sm font-medium">GitHub</span>
+        </a>
+    </div>
+
+    </div>
+
+                <form action="https://api.web3forms.com/submit" method="POST" class="bg-white p-8 rounded-xl shadow-2xl space-y-4">
+    <input type="hidden" name="access_key" value="de19a8d0-1603-498d-b385-b1e46f45a3c4"> 
+    
+    <input type="hidden" name="subject" value="New Portfolio Contact from Sandhoshivany">
+
+    <div>
+        <label for="name" class="block text-sm font-medium text-gray-700">Name</label>
+        <input type="text" id="name" name="name" required class="mt-1 block w-full px-3 py-2 border border-indigo-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm">
+    </div>
+    <div>
+        <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
+        <input type="email" id="email" name="email" required class="mt-1 block w-full px-3 py-2 border border-indigo-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm">
+    </div>
+    <div>
+        <label for="message" class="block text-sm font-medium text-gray-700">Message</label>
+        <textarea id="message" name="message" rows="4" required class="mt-1 block w-full px-3 py-2 border border-indigo-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm"></textarea>
+    </div>
+    <div>
+        <button type="submit" class="w-full flex justify-center py-3 px-4 border border-transparent rounded-md shadow-sm text-base font-medium text-white bg-indigo-600 hover:bg-indigo-700 transition duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500">
+            Send Message
+        </button>
+    </div>
+</form>
+            </div>
+        </section>
+    </main>
+
+    <div id="project-modal" class="fixed inset-0 bg-black bg-opacity-75 z-[100] hidden justify-center items-center p-4">
+        <div class="bg-white rounded-lg max-w-4xl w-full max-h-[90vh] overflow-y-auto relative p-6">
+            <button id="close-modal-button" class="absolute top-3 right-3 text-gray-500 hover:text-gray-900 z-10" aria-label="Close Modal">
+                <div data-lucide="x" class="w-6 h-6"></div>
+            </button>
+            <h3 id="modal-title" class="text-3xl font-bold text-gray-900 mb-6 border-b pb-2">Project Title</h3>
+            
+            <div id="modal-image-gallery" class="space-y-6">
+                </div>
+
+            <div id="modal-project-details" class="mt-8 pt-4 border-t">
+                <h4 class="text-xl font-semibold mb-2">Project Description</h4>
+                <p id="modal-description" class="text-gray-600"></p>
+            </div>
+        </div>
+    </div>
+
+
+    <script>
+        // Project Data Structure for the Modal - REPLACE PLACEHOLDERS WITH REAL IMAGE PATHS
+        const projectData = {
+            'ecommerce': {
+                title: 'E-Commerce Platform Redesign',
+                description: "A full-stack application built with React and Node.js, focusing on optimized checkout flows and a responsive mobile experience. Key features include user authentication, product search, cart management, and payment integration.",
+                images: [
+                    'images/ecom.png', // Replace with actual image paths
+                    'images/ecom1.png',
+                    'images/ecom2.png'
+                ]
+            },
+            'analytics': {
+                title: 'Real-Time Analytics Dashboard',
+                description: "A data visualization tool using Vue.js and D3.js to display complex metrics with interactive charts and tables, offering deep insights into user behavior and system performance.",
+                images: [
+                    'images/Screenshot 2025-12-01 144300.png',
+                    'images/Screenshot 2025-12-01 144350.png'
+                ]
+            },
+            'design': {
+                title: 'Design ',
+                description: "A clean, custom-built documentation site for a reusable component library, focusing on clarity, accessibility, and ease of use for other developers and designers.",
+                images: [
+                    'images/img_temp_gourmet_catering.jpg',
+                    'images/Responsive-Coffee-Website-in-HTML-and-CSS.jpg'
+                ]
+            }
+        };
+
+        document.addEventListener('DOMContentLoaded', () => {
+            // Elements
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const navLinks = document.querySelectorAll('nav a[href^="#"]');
+            const projectModal = document.getElementById('project-modal');
+            const closeModalButton = document.getElementById('close-modal-button');
+            const projectButtons = document.querySelectorAll('button[data-action="open-modal"]');
+            const modalGallery = document.getElementById('modal-image-gallery');
+            const modalTitle = document.getElementById('modal-title');
+            const modalDescription = document.getElementById('modal-description');
+
+
+            // --- Helper Function: Open Modal ---
+            const openModal = (projectId) => {
+                const project = projectData[projectId];
+                if (!project) return;
+
+                // 1. Set text content
+                modalTitle.textContent = project.title;
+                modalDescription.textContent = project.description;
+
+                // 2. Load Images
+                modalGallery.innerHTML = project.images.map((imgSrc, index) => `
+                    <div class="rounded-lg overflow-hidden shadow-xl border border-gray-200">
+                        <img src="${imgSrc}" alt="${project.title} Screenshot ${index + 1}" class="w-full h-auto object-cover"/>
+                    </div>
+                `).join('');
+
+                // 3. Show modal
+                projectModal.classList.remove('hidden');
+                projectModal.classList.add('flex');
+                document.body.style.overflow = 'hidden'; // Prevent scrolling background
+                lucide.createIcons(); // Re-initialize icons inside the modal
+            };
+
+            // --- Helper Function: Close Modal ---
+            const closeModal = () => {
+                projectModal.classList.add('hidden');
+                projectModal.classList.remove('flex');
+                document.body.style.overflow = ''; // Restore scrolling
+            };
+
+            // --- Event Listeners for Modal ---
+            projectButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    const projectId = button.getAttribute('data-project-id');
+                    openModal(projectId);
+                });
+            });
+
+            closeModalButton.addEventListener('click', closeModal);
+
+            // Close modal when clicking outside (on the overlay)
+            projectModal.addEventListener('click', (e) => {
+                if (e.target === projectModal) {
+                    closeModal();
+                }
+            });
+
+            // Close modal on ESC key
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && projectModal.classList.contains('flex')) {
+                    closeModal();
+                }
+            });
+
+            // --- Intersection Observer (Fade-in on scroll) Logic ---
+            const faders = document.querySelectorAll('.fade-in-section');
+
+            const appearOptions = {
+                threshold: 0.2,
+                rootMargin: "0px 0px -50px 0px"
+            };
+
+            const appearOnScroll = new IntersectionObserver(function(entries, appearOnScroll) {
+                entries.forEach(entry => {
+                    if (!entry.isIntersecting) {
+                        return;
+                    } else {
+                        entry.target.classList.add('is-visible');
+                        appearOnScroll.unobserve(entry.target);
+                    }
+                });
+            }, appearOptions);
+
+            faders.forEach(fader => {
+                appearOnScroll.observe(fader);
+            });
+            // --- End Intersection Observer Logic ---
+
+            // Mobile menu toggle logic
+            mobileMenuButton.addEventListener('click', () => {
+                const isExpanded = mobileMenuButton.getAttribute('aria-expanded') === 'true' || false;
+                mobileMenuButton.setAttribute('aria-expanded', !isExpanded);
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Smooth scrolling and closing mobile menu on link click
+            navLinks.forEach(link => {
+                link.addEventListener('click', function (e) {
+                    // Check if it's an internal hash link (and not a download link)
+                    if (this.hash.length > 0 && !this.hasAttribute('download')) {
+                        e.preventDefault();
+                        const targetElement = document.querySelector(this.hash);
+
+                        if (targetElement) {
+                            window.scrollTo({
+                                top: targetElement.offsetTop - 80,
+                                behavior: 'smooth'
+                            });
+                        }
+
+                        // Close mobile menu if open
+                        if (!mobileMenu.classList.contains('hidden')) {
+                            mobileMenu.classList.add('hidden');
+                            mobileMenuButton.setAttribute('aria-expanded', 'false');
+                        }
+                    }
+                });
+            });
+
+            // Lucide Icons initialization
+            lucide.createIcons();
+        });
+    </script>
+</body>
+</html>
